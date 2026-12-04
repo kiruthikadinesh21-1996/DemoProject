@@ -1,0 +1,60 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.20.0
+2 info using node@v26.13.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\Playwright Ai\.npmrc
+5 silly config load:file:C:\Users\Kiruthika Dinesh\.npmrc
+6 silly config load:file:C:\Users\Kiruthika Dinesh\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm exec playwright-mcp --help
+8 verbose argv "--offline" "false" "--cache" ".npm-cache" "exec" "--yes" "--package" "@playwright/mcp" "--" "playwright-mcp" "--help"
+9 verbose logfile logs-max:10 dir:D:\Playwright Ai\.npm-cache\_logs\2026-11-20T12_45_46_748Z-
+10 verbose logfile D:\Playwright Ai\.npm-cache\_logs\2026-11-20T12_45_46_748Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4395630592 maxSize:1098907648 maxEntrySize:549453824
+13 http fetch GET 200 https://registry.npmjs.org/@playwright%2fmcp 566ms (cache miss)
+14 silly packumentCache heap:4395630592 maxSize:1098907648 maxEntrySize:549453824
+15 silly idealTree buildDeps
+16 silly fetch manifest @playwright/mcp@0.0.86
+17 silly packumentCache full:https://registry.npmjs.org/@playwright%2fmcp cache-miss
+18 http fetch GET 200 https://registry.npmjs.org/npm 917ms
+19 http fetch GET 200 https://registry.npmjs.org/@playwright%2fmcp 410ms (cache miss)
+20 silly packumentCache full:https://registry.npmjs.org/@playwright%2fmcp set size:undefined disposed:false
+21 silly placeDep ROOT @playwright/mcp@0.0.86 OK for:  want: 0.0.86
+22 silly fetch manifest playwright@1.66.0-alpha-2026-11-18
+23 silly packumentCache full:https://registry.npmjs.org/playwright cache-miss
+24 silly fetch manifest playwright-core@1.66.0-alpha-2026-11-18
+25 silly packumentCache full:https://registry.npmjs.org/playwright-core cache-miss
+26 http fetch GET 200 https://registry.npmjs.org/playwright-core 910ms (cache miss)
+27 silly packumentCache full:https://registry.npmjs.org/playwright-core set size:undefined disposed:false
+28 http fetch GET 200 https://registry.npmjs.org/playwright 1067ms (cache miss)
+29 silly packumentCache full:https://registry.npmjs.org/playwright set size:undefined disposed:false
+30 silly placeDep ROOT playwright@1.66.0-alpha-2026-11-18 OK for: @playwright/mcp@0.0.86 want: 1.66.0-alpha-2026-11-18
+31 silly placeDep ROOT playwright-core@1.66.0-alpha-2026-11-18 OK for: @playwright/mcp@0.0.86 want: 1.66.0-alpha-2026-11-18
+32 silly reify moves {}
+33 silly audit bulk request {
+33 silly audit   '@playwright/mcp': [ '0.0.86' ],
+33 silly audit   playwright: [ '1.66.0-alpha-2026-11-18' ],
+33 silly audit   'playwright-core': [ '1.66.0-alpha-2026-11-18' ]
+33 silly audit }
+34 http cache playwright-core@https://registry.npmjs.org/playwright-core/-/playwright-core-1.66.0-alpha-2026-11-18.tgz 0ms (cache hit)
+35 http cache playwright@https://registry.npmjs.org/playwright/-/playwright-1.66.0-alpha-2026-11-18.tgz 0ms (cache hit)
+36 http cache @playwright/mcp@https://registry.npmjs.org/@playwright/mcp/-/mcp-0.0.86.tgz 0ms (cache hit)
+37 silly tarball no local data for playwright-core@https://registry.npmjs.org/playwright-core/-/playwright-core-1.66.0-alpha-2026-11-18.tgz. Extracting by manifest.
+38 silly tarball no local data for playwright@https://registry.npmjs.org/playwright/-/playwright-1.66.0-alpha-2026-11-18.tgz. Extracting by manifest.
+39 silly tarball no local data for @playwright/mcp@https://registry.npmjs.org/@playwright/mcp/-/mcp-0.0.86.tgz. Extracting by manifest.
+40 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 321ms
+41 silly audit report {}
+42 http fetch GET 200 https://registry.npmjs.org/@playwright/mcp/-/mcp-0.0.86.tgz 385ms (cache miss)
+43 http fetch GET 200 https://registry.npmjs.org/playwright/-/playwright-1.66.0-alpha-2026-11-18.tgz 936ms (cache miss)
+44 http fetch GET 200 https://registry.npmjs.org/playwright-core/-/playwright-core-1.66.0-alpha-2026-11-18.tgz 1256ms (cache miss)
+45 verbose cwd D:\Playwright Ai
+46 verbose os Windows_NT 10.0.26300
+47 verbose node v26.13.0
+48 verbose npm  v11.20.0
+49 notice
+49 notice New major version of npm available! 11.20.0 -> 12.2.3
+49 notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+49 notice To update run: npm install -g npm@12.2.3
+49 notice  { force: true, Symbol(proc-log.meta): true }
+50 verbose exit 0
+51 info ok

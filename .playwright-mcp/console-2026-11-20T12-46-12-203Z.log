@@ -1,0 +1,3 @@
+[    1005ms] [INFO] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113 @ https://www.shopsy.in/:1503
+[    1977ms] [INFO] [2026-11-20T12:46:14.179Z]  Performance: Metric value should be an Integer, setting the value as : 72. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[    1978ms] [INFO] [2026-11-20T12:46:14.181Z]  Performance: Metric value should be an Integer, setting the value as : 877. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
