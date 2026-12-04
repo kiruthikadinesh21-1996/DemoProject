@@ -1,0 +1,74 @@
+[    1102ms] [INFO] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113 @ https://www.shopsy.in/:1506
+[    1940ms] [INFO] [2026-11-20T12:46:25.848Z]  Performance: Metric value should be an Integer, setting the value as : 65. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[    2141ms] [INFO] [2026-11-20T12:46:26.048Z]  Performance: Metric value should be an Integer, setting the value as : 931. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[    3298ms] [INFO] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113 @ https://www.shopsy.in/:1553
+[    4002ms] [INFO] [2026-11-20T12:46:27.909Z]  Performance: Metric value should be an Integer, setting the value as : 51. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[    4002ms] [INFO] [2026-11-20T12:46:27.910Z]  Performance: Metric value should be an Integer, setting the value as : 830. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[    4077ms] [INFO] [2026-11-20T12:46:27.985Z]  Performance: Metric value should be an Integer, setting the value as : 10. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[    5111ms] [INFO] [2026-11-20T12:46:29.019Z]  Performance: Metric value should be an Integer, setting the value as : 776. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[    5137ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[    5299ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[    5333ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[    5482ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[    5577ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[    5676ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[    5991ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[    6299ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[    7818ms] [INFO] [2026-11-20T12:46:31.726Z]  Performance: Metric value should be an Integer, setting the value as : 86. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[    8290ms] [INFO] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113 @ https://www.shopsy.in/:1
+[    9389ms] [INFO] [2026-11-20T12:46:33.296Z]  Performance: Metric value should be an Integer, setting the value as : 0. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[   10522ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   10676ms] [INFO] [2026-11-20T12:46:34.583Z]  Performance: Metric value should be an Integer, setting the value as : 309. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[   10751ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   10980ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   11285ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   11447ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   11911ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   12566ms] [INFO] [2026-11-20T12:46:36.474Z]  Performance: Metric value should be an Integer, setting the value as : 51. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[   12567ms] [INFO] [2026-11-20T12:46:36.474Z]  Performance: Metric value should be an Integer, setting the value as : 688. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[   12574ms] [INFO] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113 @ https://www.shopsy.in/:1
+[   12682ms] [INFO] [2026-11-20T12:46:36.590Z]  Performance: Metric value should be an Integer, setting the value as : 1. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[   14258ms] [INFO] [2026-11-20T12:46:38.166Z]  Performance: Metric value should be an Integer, setting the value as : 348. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[   14259ms] [INFO] [2026-11-20T12:46:38.167Z]  Performance: Metric value should be an Integer, setting the value as : 1273. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[   14291ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   14526ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   14699ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   14872ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   15972ms] [INFO] [2026-11-20T12:46:39.879Z]  Performance: Metric value should be an Integer, setting the value as : 63. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[   15972ms] [INFO] [2026-11-20T12:46:39.880Z]  Performance: Metric value should be an Integer, setting the value as : 521. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[   16077ms] [INFO] [2026-11-20T12:46:39.984Z]  Performance: Metric value should be an Integer, setting the value as : 1. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[   16938ms] [INFO] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113 @ https://www.shopsy.in/search?q=zzqvxxqz987641:1
+[   17045ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   17048ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   17147ms] [INFO] [2026-11-20T12:46:41.055Z]  Performance: Metric value should be an Integer, setting the value as : 247. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[   17148ms] [INFO] [2026-11-20T12:46:41.056Z]  Performance: Metric value should be an Integer, setting the value as : 889. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[   17187ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   17230ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   17358ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   17456ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   17525ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   17660ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   19425ms] [INFO] [2026-11-20T12:46:43.332Z]  Performance: Metric value should be an Integer, setting the value as : 54. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[   19426ms] [INFO] [2026-11-20T12:46:43.333Z]  Performance: Metric value should be an Integer, setting the value as : 721. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[   19520ms] [INFO] [2026-11-20T12:46:43.428Z]  Performance: Metric value should be an Integer, setting the value as : 1. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[   20077ms] [INFO] [2026-11-20T12:46:43.985Z]  Performance: Metric value should be an Integer, setting the value as : 50. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[   20078ms] [INFO] [2026-11-20T12:46:43.985Z]  Performance: Metric value should be an Integer, setting the value as : 530. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[   20148ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   20321ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   20491ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   20625ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   22757ms] [INFO] [2026-11-20T12:46:46.664Z]  Performance: Metric value should be an Integer, setting the value as : 61. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[   22757ms] [INFO] [2026-11-20T12:46:46.665Z]  Performance: Metric value should be an Integer, setting the value as : 587. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[   22786ms] [INFO] [2026-11-20T12:46:46.693Z]  Performance: Metric value should be an Integer, setting the value as : 0. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[   23190ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.shopsy.in/2.rome/api/4/discover/autosuggest:1
+[   23743ms] [INFO] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113 @ https://www.shopsy.in/search?q=zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz:1
+[   23803ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   23831ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   23991ms] [INFO] [2026-11-20T12:46:47.898Z]  Performance: Metric value should be an Integer, setting the value as : 280. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[   23992ms] [INFO] [2026-11-20T12:46:47.899Z]  Performance: Metric value should be an Integer, setting the value as : 954. @ https://static-assets-web.flixcart.com/batman-returns/batman-returns/_next/static/chunks/8546.14c94db39b78cfae.js:346
+[   24036ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   24039ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   24221ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   24239ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   24392ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1
+[   24412ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.shopsy.in/2.rome/api/3/data/collector/business:1

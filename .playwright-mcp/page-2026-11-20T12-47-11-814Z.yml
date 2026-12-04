@@ -1,0 +1,1040 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - link "Go Home" [ref=e7] [cursor=pointer]:
+          - /url: /
+        - textbox "Search for Products, Brands and More" [ref=e19]
+      - generic [ref=e20]:
+        - generic [ref=e21] [cursor=pointer]: Login
+        - generic [ref=e33] [cursor=pointer]: Cart
+        - link "Become a Seller" [ref=e43] [cursor=pointer]:
+          - /url: http://seller.shopsy.in/
+        - generic [ref=e51] [cursor=pointer]
+    - generic [ref=e60]:
+      - generic [ref=e64]:
+        - generic [ref=e67]:
+          - link "cat nav image Women Clothing" [ref=e69] [cursor=pointer]:
+            - /url: /womens-clothing-online
+            - generic [ref=e70]:
+              - img "cat nav image" [ref=e71]
+              - generic [ref=e72]: Women Clothing
+          - link "cat nav image Men Clothing" [ref=e76] [cursor=pointer]:
+            - /url: /mens-clothing-online
+            - generic [ref=e77]:
+              - img "cat nav image" [ref=e78]
+              - generic [ref=e79]: Men Clothing
+          - link "cat nav image Kids Clothing" [ref=e83] [cursor=pointer]:
+            - /url: /kids-clothing-online
+            - generic [ref=e84]:
+              - img "cat nav image" [ref=e85]
+              - generic [ref=e86]: Kids Clothing
+          - link "cat nav image Footwear" [ref=e90] [cursor=pointer]:
+            - /url: /footwear-online
+            - generic [ref=e91]:
+              - img "cat nav image" [ref=e92]
+              - generic [ref=e93]: Footwear
+          - generic [ref=e97] [cursor=pointer]:
+            - img "cat nav image" [ref=e98]
+            - generic [ref=e99]: Beauty Wellness & More
+          - generic [ref=e103] [cursor=pointer]:
+            - img "cat nav image" [ref=e104]
+            - generic [ref=e105]: Accessories & more
+          - link "cat nav image Home Decor" [ref=e109] [cursor=pointer]:
+            - /url: /home-decor-online
+            - generic [ref=e110]:
+              - img "cat nav image" [ref=e111]
+              - generic [ref=e112]: Home Decor
+          - link "cat nav image Home Furnishing" [ref=e116] [cursor=pointer]:
+            - /url: /home-furnishing-online
+            - generic [ref=e117]:
+              - img "cat nav image" [ref=e118]
+              - generic [ref=e119]: Home Furnishing
+          - generic [ref=e123] [cursor=pointer]:
+            - img "cat nav image" [ref=e124]
+            - generic [ref=e125]: Kitchen & Appliances
+          - generic [ref=e129] [cursor=pointer]:
+            - img "cat nav image" [ref=e130]
+            - generic [ref=e131]: Sports, Health & Fitness
+          - generic [ref=e135] [cursor=pointer]:
+            - img "cat nav image" [ref=e136]
+            - generic [ref=e137]: Toys & Stationery
+          - generic [ref=e141] [cursor=pointer]:
+            - img "cat nav image" [ref=e142]
+            - generic [ref=e143]: Electronics & Accessories
+        - button "Next" [ref=e146] [cursor=pointer]
+        - button "Previous" [disabled] [ref=e147] [cursor=pointer]
+      - generic [ref=e158]:
+        - img "Image Placeholder" [ref=e159]
+        - img "Image Placeholder" [ref=e160]
+      - generic [ref=e171]:
+        - img "Image Placeholder" [ref=e172]
+        - img "Image Placeholder" [ref=e173]
+      - generic [ref=e179]:
+        - generic [ref=e184]:
+          - img "Image Placeholder" [ref=e185]
+          - img "Image Placeholder" [ref=e186]
+        - generic [ref=e191]:
+          - img "Image Placeholder" [ref=e192]
+          - img "Image Placeholder" [ref=e193]
+        - generic [ref=e198]:
+          - img "Image Placeholder" [ref=e199]
+          - img "Image Placeholder" [ref=e200]
+      - generic [ref=e211]:
+        - img "Image Placeholder" [ref=e212]
+        - img "Image Placeholder" [ref=e213]
+      - generic [ref=e219]:
+        - generic [ref=e223]:
+          - img "Image Placeholder" [ref=e224]
+          - img "Image Placeholder" [ref=e225]
+        - generic [ref=e229]:
+          - img "Image Placeholder" [ref=e230]
+          - img "Image Placeholder" [ref=e231]
+        - generic [ref=e235]:
+          - img "Image Placeholder" [ref=e236]
+          - img "Image Placeholder" [ref=e237]
+        - generic [ref=e241]:
+          - img "Image Placeholder" [ref=e242]
+          - img "Image Placeholder" [ref=e243]
+      - generic [ref=e244]:
+        - progressbar "Hang on. Loading Content..." [ref=e246]
+        - generic [ref=e251]:
+          - generic [ref=e252]:
+            - generic [ref=e254] [cursor=pointer]:
+              - generic [ref=e255]: Shopsy - Your go-to place for Online Shopping
+              - generic [ref=e256]: "-"
+            - generic [ref=e258]:
+              - paragraph
+              - heading [level=1] [ref=e259]:
+                - strong [ref=e260]: "Shopsy: Your One-stop Shop for Everything You Need"
+              - paragraph [ref=e261]: Offering a seamless user interface for your shopping ventures, Shopsy is an e-commerce platform in India. With the advent of online shopping, availing of your required products from your comfort zone has become a hassle-free endeavour. Whether you shop online for clothing, footwear, or accessories, you can find a wide array of options at your fingertips while shopping online from Shopsy. This way, you also have the scope to explore a plethora of choices for you with just a few swipes and clicks. So, your shopping experience can not only become significantly streamlined but also be time-saving and convenient.
+              - paragraph [ref=e262]:
+                - strong [ref=e263]: Explore a Wide Range of Products Across All Categories
+              - paragraph [ref=e264]: The expansive collection of products available on this online store ensures that your required items are only just a few clicks away. Shopsy has a wide selection of over fifteen crore product listings, capable of catering to a vast range of your requirements. So, browse the different categories and options in order to shop online for the items that can suit your needs the most.
+              - heading [level=3] [ref=e265]:
+                - strong [ref=e266]: Women’s Clothing
+              - paragraph [ref=e267]:
+                - text: If you are looking to revamp your wardrobe collection and make a bold style statement whenever you are stepping out, you can shop online for the extensive range of womenswear that is available on this online shopping site. Whether you are looking for ethnic choices or western alternatives, you can find your preferred outfits with absolute ease. These women’s dresses include the likes of jeans, camisoles, gowns, blouses, nightwear,
+                - link "tops" [ref=e268] [cursor=pointer]:
+                  - /url: /women-tops-online
+                - text: ", trousers, and so much more. Furthermore, you can also find comfy intimate wear options that can keep you relaxed throughout your everyday adventures."
+              - heading [level=3] [ref=e269]:
+                - strong [ref=e270]: Men’s Clothing
+              - paragraph [ref=e271]:
+                - text: Make your mark with dapper outfit choices that can adequately capture your personality. Shop online for formal and casual menswear that can help you keep your fashion game at its peak. From western shirts and trousers to ethnic kurtas and everything in between, find outfits that can set you apart from the crowd. The collection also includes
+                - link "T-shirts for men" [ref=e272] [cursor=pointer]:
+                  - /url: /tshirt-for-men-online
+                - text: ", as well as innerwear options that can keep you cosy during your day-to-day tasks. You can also pair these suave outfits with cool and funky accessories to further enhance the overall aesthetic appeal of your ensemble."
+              - heading [level=3] [ref=e273]:
+                - strong [ref=e274]: Trendy Footwear Selection
+              - paragraph [ref=e275]:
+                - text: Complete your dashing look with a fashionable pair of footwear and step out in style. You can shop online for a wide range of footwear options that not only have appealing appearances but can also keep your feet well-protected. The collection includes
+                - link "footwear for men" [ref=e276] [cursor=pointer]:
+                  - /url: /mens-footwear-online
+                - text: and women alike. Moreover, you can also find adorable shoes for kids, which you can get in order to dress up your precious little ones. From casual flip-flops and slides to performance footwear like running shoes and sneakers, find the ideal pairs for you or your loved one without any stress.
+              - heading [level=3] [ref=e277]:
+                - strong [ref=e278]: Fashionable Accessories
+              - paragraph [ref=e279]:
+                - text: Shop online for fashion-forward accessories that can help you add some glam and glitz to your overall get-up. Have a look at the range of
+                - link "jewellery sets" [ref=e280] [cursor=pointer]:
+                  - /url: /jewellery-sets-online
+                - text: that can make you the talk of the town when you are attending a social gathering. You can also avail of stunning handbags and wallets that combine functionality and elegance with ease. On the other hand, you can scroll through the different wristwatches, which become more than timekeepers when you are sporting them. You can also online purchase items like belts that further accentuate your outfits.
+              - heading [level=3] [ref=e281]:
+                - strong [ref=e282]: Stunning Beauty and Wellness
+              - paragraph [ref=e283]:
+                - text: Shop online for new and exciting beauty and wellness products for your self-care routine from the vast collection available. Some of these products include the likes of makeup kits, hair straighteners, face washes, fragrances, hair care items,
+                - link "nail paints" [ref=e284] [cursor=pointer]:
+                  - /url: /nail-polish-online
+                - text: ", and several other options. Depending on your preferences, you can buy these products as singular items or can also go for combo packs containing several of these products when you are online shopping. Apart from that, you can get your hands on safe and secure health products, such as sanitary pads, that can help you take care of your hygiene and overall well-being."
+              - heading [level=3] [ref=e285]:
+                - strong [ref=e286]: Home Utility and Essentials
+              - paragraph [ref=e287]:
+                - text: Shop online for everyday essentials that you require for your household by browsing and choosing products from the extensive collection available on Shopsy. You can check out products like plastic
+                - link "containers" [ref=e288] [cursor=pointer]:
+                  - /url: /kitchen-containers-online
+                - text: that you can use to keep your foods fresh. Several dining sets are also available when you are online buying. These sets have a stunning visual appeal that can make sharing a meal with your near and dear ones even more special. You can also find lightweight water bottles that can come in handy to carry your beverages. So, glance through all the options and add to your cart the products of your choice—shop online with much ease and convenience.
+              - heading [level=3] [ref=e289]:
+                - strong [ref=e290]: Electronics
+              - paragraph [ref=e291]: Shop online for a wide range of electronic items that can come in handy for you in different day-to-day scenarios. You can easily find products like mobile phones and laptops from various companies in a matter of minutes when you are shopping online. This way, you can easily check and compare the features and attributes of the products and place your order for the ones that suit your requirements the most. You can also get wired and wireless headphones that can help you enjoy an immersive audio-visual experience while consuming multimedia.
+              - heading [level=3] [ref=e292]:
+                - strong [ref=e293]: Playful Toys and Stationery
+              - paragraph [ref=e294]: Surprise your precious little ones by bringing home new and exciting toys that can make their playtime even more special. From soft toys and building blocks to puzzles and numerous other options, shop online for the items that can be a proper fit for your youngsters. These toys can keep them entertained and also boost their overall physical and cognitive growth. On the other hand, you can find handy stationery items on this online shopping site too. Some of these products include keychains, adhesive tapes, plastic stands, and many more.
+              - heading [level=3] [ref=e295]:
+                - strong [ref=e296]: Get Budget-friendly Fashion Finds
+              - paragraph [ref=e297]: The diverse range of fashionable products on Shopsy are available in varied price ranges. As a result, you have the scope to explore and shop online for your choices and opt for the items that suit your preferences. There are numerous products available that make certain you get the items of your choice without spending much. You should also keep an eye out for available offers and deals when you shop online to make an informed decision. The platform also offers a substantial discount on your first order on Shopsy, making your shopping experience even more beneficial.
+              - heading [level=2] [ref=e298]:
+                - strong [ref=e299]: Download the Shopsy App Now for Easy Shopping!
+              - paragraph [ref=e300]: So, why think twice about starting your online buying ventures on Shopsy then? Download the app today in order to shop online from the comfort of your home or wherever you are. The app is compatible with a number of your devices, making certain that you can access the vast assortment of products with ease. So, glance through the items at your disposal and enjoy getting spoilt for choices. When you are using this app, you also have multiple payment methods available for you, which can come in handy in making safer monetary transactions.
+              - heading [level=2] [ref=e301]:
+                - strong [ref=e302]: The Evolution of Shopsy
+              - paragraph [ref=e303]: Beginning the journey in 2021, the platform Shopsy currently has more than a hundred million users. As a B2C company, Shopsy has successfully become a prominent name in the national marketplace. The platform makes sure that it has a user interface that can adequately cater to customers from Tier-2 and Tier-3 cities who shop online. Moreover, Shopsy offers a seamless vernacular experience to help non-English speakers utilise the app with ease.
+              - heading [level=2] [ref=e304]:
+                - strong [ref=e305]: Experience Hassle-free Shopping Today at Shopsy
+              - paragraph [ref=e306]: With Shopsy, you can reduce the time and effort spent trying to find the products that can meet your interests. So, redefine how you shop for your essentials, from your outfits to your household stuff and several other products, when you are using the Shopsy app. You can easily scroll through the available choices and read the product descriptions for your preferred items to gain adequate insights. There are several filters available, which can also help you to further narrow down your search. Once you have decided on the products of your choice, you can add them to your shopping cart and proceed to place your order with just a few simple clicks. Subsequently, you will need to provide a suitable address and get the products that you have ordered delivered to your preferred location. So, why wait then? Download Shopsy and start to shop online today.
+              - paragraph
+              - paragraph [ref=e307]:
+                - generic [ref=e308]:
+                  - text: "Clothing:"
+                  - link "Shorts" [ref=e309] [cursor=pointer]:
+                    - /url: /shorts-online
+                  - text: "|"
+                  - link "Suits" [ref=e310] [cursor=pointer]:
+                    - /url: /suits-online
+                  - text: "|"
+                  - link "Shirts" [ref=e311] [cursor=pointer]:
+                    - /url: /shirts-online
+                  - text: "|"
+                  - link "Co-Ord Sets" [ref=e312] [cursor=pointer]:
+                    - /url: /co-ord-sets-online
+                  - text: "|"
+                  - link "Jackets" [ref=e313] [cursor=pointer]:
+                    - /url: /jackets-online
+                  - text: "|"
+                  - link "Jeans" [ref=e314] [cursor=pointer]:
+                    - /url: /jeans-online
+                  - text: "|"
+                  - link "SweatShirts" [ref=e315] [cursor=pointer]:
+                    - /url: /sweatshirts-online
+                  - text: "|"
+                  - link "Trousers" [ref=e316] [cursor=pointer]:
+                    - /url: /trousers-online
+                  - text: "|"
+                  - link "Fabrics" [ref=e317] [cursor=pointer]:
+                    - /url: /fabrics-online
+                  - text: "|"
+                  - link "Tracksuits" [ref=e318] [cursor=pointer]:
+                    - /url: /tracksuits-online
+                  - text: "|"
+                  - link "Couple T-Shirts" [ref=e319] [cursor=pointer]:
+                    - /url: /couple-t-shirts-online
+                  - text: "|"
+                  - link "Shrugs" [ref=e320] [cursor=pointer]:
+                    - /url: /shrugs-online
+                  - text: "|"
+                  - link "Night Suits" [ref=e321] [cursor=pointer]:
+                    - /url: /night-suits-online
+                - text: "Women Clothing:"
+                - generic [ref=e322]:
+                  - link "Sarees" [ref=e323] [cursor=pointer]:
+                    - /url: /sarees-online
+                  - text: "|"
+                  - link "Women Dresses" [ref=e324] [cursor=pointer]:
+                    - /url: /womens-dresses-online
+                  - text: "|"
+                  - link "Womens Top" [ref=e325] [cursor=pointer]:
+                    - /url: /women-tops-online
+                  - text: "|"
+                  - link "Women Kurtas" [ref=e326] [cursor=pointer]:
+                    - /url: /women-kurtas-online
+                  - text: "|"
+                  - link "Bra" [ref=e327] [cursor=pointer]:
+                    - /url: /bra-online
+                  - text: "|"
+                  - link "T-Shirts For Women" [ref=e328] [cursor=pointer]:
+                    - /url: /tshirts-for-women-online
+                  - text: "|"
+                  - link "Women Jeans" [ref=e329] [cursor=pointer]:
+                    - /url: /women-jeans-online
+                  - text: "|"
+                  - link "Jumpsuits For Women" [ref=e330] [cursor=pointer]:
+                    - /url: /women-jumpsuits-online
+                  - text: "|"
+                  - link "Blouses" [ref=e331] [cursor=pointer]:
+                    - /url: /blouse-online
+                  - text: "|"
+                  - link "Jackets For Women" [ref=e332] [cursor=pointer]:
+                    - /url: /jackets-for-women-online
+                  - text: "|"
+                  - link "Lehenga Cholis" [ref=e333] [cursor=pointer]:
+                    - /url: /lehenga-cholis-online
+                  - text: "|"
+                  - link "Shirts For Women" [ref=e334] [cursor=pointer]:
+                    - /url: /shirts-for-women-online
+                  - text: "|"
+                  - link "Nightdress For Womens" [ref=e335] [cursor=pointer]:
+                    - /url: /nightdress-for-womens-online
+                  - text: "|"
+                  - link "Women SweatShirts" [ref=e336] [cursor=pointer]:
+                    - /url: /women-sweatshirts-online
+                  - text: "|"
+                  - link "Womens Trousers" [ref=e337] [cursor=pointer]:
+                    - /url: /women-trousers-online
+                  - text: "|"
+                  - link "Skirts" [ref=e338] [cursor=pointer]:
+                    - /url: /skirts-online
+                  - text: "|"
+                  - link "Shrugs For Women" [ref=e339] [cursor=pointer]:
+                    - /url: /shrugs-for-women-online
+                  - text: "|"
+                  - link "Dupattas" [ref=e340] [cursor=pointer]:
+                    - /url: /dupattas-online
+                  - text: "|"
+                  - link "Petticoats" [ref=e341] [cursor=pointer]:
+                    - /url: /petticoats-online
+                  - text: "|"
+                  - link "Women Panties" [ref=e342] [cursor=pointer]:
+                    - /url: /panties-online
+                - text: "Men Clothing:"
+                - generic [ref=e343]:
+                  - link "Mens Trousers" [ref=e344] [cursor=pointer]:
+                    - /url: /mens-trousers-online
+                  - text: "|"
+                  - link "Kurta For Men" [ref=e345] [cursor=pointer]:
+                    - /url: /kurtas-for-men-online
+                  - text: "|"
+                  - link "T-Shirts For Men" [ref=e346] [cursor=pointer]:
+                    - /url: /tshirt-for-men-online
+                  - text: "|"
+                  - link "Mens SweatShirts" [ref=e347] [cursor=pointer]:
+                    - /url: /mens-sweatshirts-online
+                  - text: "|"
+                  - link "Suits For Men" [ref=e348] [cursor=pointer]:
+                    - /url: /suits-for-men-online
+                  - text: "|"
+                  - link "Men Shorts" [ref=e349] [cursor=pointer]:
+                    - /url: /mens-shorts-online
+                  - text: "|"
+                  - link "Men Track Pant" [ref=e350] [cursor=pointer]:
+                    - /url: /mens-track-pants-online
+                  - text: "|"
+                  - link "Blazers For Men" [ref=e351] [cursor=pointer]:
+                    - /url: /blazers-for-men-online
+                  - text: "|"
+                  - link "Mens Shirts" [ref=e352] [cursor=pointer]:
+                    - /url: /shirts-for-men-online
+                - text: "Kids Clothing:"
+                - generic [ref=e353]:
+                  - link "Kids Clothing" [ref=e354] [cursor=pointer]:
+                    - /url: /kids-clothing-online
+                  - text: "|"
+                  - link "Kids Night Suits" [ref=e355] [cursor=pointer]:
+                    - /url: /kids-night-suits-online
+                  - text: "|"
+                  - link "Kids T-Shirts" [ref=e356] [cursor=pointer]:
+                    - /url: /kids-tshirts-online
+                  - text: "|"
+                  - link "Kids Ethnic Wear" [ref=e357] [cursor=pointer]:
+                    - /url: /kids-ethnic-wear-online
+                  - text: "|"
+                  - link "Kids Jackets" [ref=e358] [cursor=pointer]:
+                    - /url: /kids-jackets-online
+                  - text: "|"
+                  - link "Kids Jeans" [ref=e359] [cursor=pointer]:
+                    - /url: /kids-jeans-online
+                  - text: "|"
+                  - link "Kids Tracksuits" [ref=e360] [cursor=pointer]:
+                    - /url: /kids-tracksuits-online
+                  - text: "|"
+                  - link "Kids Socks" [ref=e361] [cursor=pointer]:
+                    - /url: /kids-socks-online
+                  - text: "|"
+                  - link "Kids Track Pants" [ref=e362] [cursor=pointer]:
+                    - /url: /kids-track-pants-online
+                - text: "Footwear:"
+                - generic [ref=e363]:
+                  - link "Mens Formal Shoes" [ref=e364] [cursor=pointer]:
+                    - /url: /mens-formal-shoes-online
+                  - text: "|"
+                  - link "Mens Slippers" [ref=e365] [cursor=pointer]:
+                    - /url: /mens-slippers-online
+                  - text: "|"
+                  - link "Sneakers For Men" [ref=e366] [cursor=pointer]:
+                    - /url: /sneakers-for-men-online
+                  - text: "|"
+                  - link "Men Sandals" [ref=e367] [cursor=pointer]:
+                    - /url: /mens-sandals-online
+                  - text: "|"
+                  - link "Sports Shoes For Men" [ref=e368] [cursor=pointer]:
+                    - /url: /sports-shoes-for-men-online
+                  - text: "|"
+                  - link "Womens Heels" [ref=e369] [cursor=pointer]:
+                    - /url: /heels-online
+                  - text: "|"
+                  - link "Womens Slippers" [ref=e370] [cursor=pointer]:
+                    - /url: /women-slippers-online
+                  - text: "|"
+                  - link "Flip Flops For Men" [ref=e371] [cursor=pointer]:
+                    - /url: /flip-flops-for-men-online
+                  - text: "|"
+                  - link "Slides For Men" [ref=e372] [cursor=pointer]:
+                    - /url: /slides-for-men-online
+                  - text: "|"
+                  - link "Boots For Men" [ref=e373] [cursor=pointer]:
+                    - /url: /boots-for-men-online
+                  - text: "|"
+                  - link "Safety Shoes" [ref=e374] [cursor=pointer]:
+                    - /url: /safety-shoes-online
+                  - text: "|"
+                  - link "Womens Sport Shoes" [ref=e375] [cursor=pointer]:
+                    - /url: /women-sports-shoes-online
+                  - text: "|"
+                  - link "Women Footwear" [ref=e376] [cursor=pointer]:
+                    - /url: /women-footwear-online
+                  - text: "|"
+                  - link "Women Flats" [ref=e377] [cursor=pointer]:
+                    - /url: /flats-online
+                - text: "Accessories for Men & Women:"
+                - generic [ref=e378]:
+                  - link "Smart Watch" [ref=e379] [cursor=pointer]:
+                    - /url: /smart-watches-online
+                  - text: "|"
+                  - link "Watches" [ref=e380] [cursor=pointer]:
+                    - /url: /watches-online
+                  - text: "|"
+                  - link "Caps" [ref=e381] [cursor=pointer]:
+                    - /url: /caps-online
+                  - text: "|"
+                  - link "Sunglasses" [ref=e382] [cursor=pointer]:
+                    - /url: /sunglasses-online
+                  - text: "|"
+                  - link "Raincoat" [ref=e383] [cursor=pointer]:
+                    - /url: /raincoats-online
+                  - text: "|"
+                  - link "Digital Watches" [ref=e384] [cursor=pointer]:
+                    - /url: /digital-watches-online
+                  - text: "|"
+                  - link "Backpacks" [ref=e385] [cursor=pointer]:
+                    - /url: /backpacks-online
+                  - text: "|"
+                  - link "Hangers" [ref=e386] [cursor=pointer]:
+                    - /url: /hanger-online
+                  - text: "|"
+                  - link "Hats" [ref=e387] [cursor=pointer]:
+                    - /url: /hats-online
+                  - text: "|"
+                  - link "Key Chains" [ref=e388] [cursor=pointer]:
+                    - /url: /key-chains-online
+                  - text: "|"
+                  - link "Socks" [ref=e389] [cursor=pointer]:
+                    - /url: /socks-online
+                  - text: "|"
+                  - link "Watch Boxes" [ref=e390] [cursor=pointer]:
+                    - /url: /watch-boxes-online
+                  - text: "|"
+                  - link "Belt" [ref=e391] [cursor=pointer]:
+                    - /url: /belt-online
+                  - text: "|"
+                  - link "Duffle Bags" [ref=e392] [cursor=pointer]:
+                    - /url: /duffle-bags-online
+                  - text: "|"
+                  - link "Watches For Men" [ref=e393] [cursor=pointer]:
+                    - /url: /watches-for-men-online
+                  - text: "|"
+                  - link "Smart Watches For Men" [ref=e394] [cursor=pointer]:
+                    - /url: /smart-watches-for-men-online
+                  - text: "|"
+                  - link "Sunglasses For Men" [ref=e395] [cursor=pointer]:
+                    - /url: /sunglasses-for-men-online
+                  - text: "|"
+                  - link "Mens Wallet" [ref=e396] [cursor=pointer]:
+                    - /url: /mens-wallet-online
+                  - text: "|"
+                  - link "Caps For Men" [ref=e397] [cursor=pointer]:
+                    - /url: /mens-caps-online
+                  - text: "|"
+                  - link "Belts For Men" [ref=e398] [cursor=pointer]:
+                    - /url: /belts-for-men-online
+                  - text: "|"
+                  - link "Earrings" [ref=e399] [cursor=pointer]:
+                    - /url: /earring-online
+                  - text: "|"
+                  - link "Mangalsutra" [ref=e400] [cursor=pointer]:
+                    - /url: /mangalsutras-online
+                  - text: "|"
+                  - link "Ring" [ref=e401] [cursor=pointer]:
+                    - /url: /ring-online
+                  - text: "|"
+                  - link "Bracelets" [ref=e402] [cursor=pointer]:
+                    - /url: /bracelets-online
+                  - text: "|"
+                  - link "Necklace" [ref=e403] [cursor=pointer]:
+                    - /url: /necklace-online
+                  - text: "|"
+                  - link "Tote Bags" [ref=e404] [cursor=pointer]:
+                    - /url: /tote-bags-for-women-online
+                  - text: "|"
+                  - link "Bangles" [ref=e405] [cursor=pointer]:
+                    - /url: /bangle-online
+                  - text: "|"
+                  - link "Sling Bags For Women" [ref=e406] [cursor=pointer]:
+                    - /url: /sling-bags-for-womens-online
+                  - text: "|"
+                  - link "Jewellery Set" [ref=e407] [cursor=pointer]:
+                    - /url: /jewellery-sets-online
+                  - text: "|"
+                  - link "Nose Ring" [ref=e408] [cursor=pointer]:
+                    - /url: /nose-ring-online
+                  - text: "|"
+                  - link "Smart Watches For Women" [ref=e409] [cursor=pointer]:
+                    - /url: /smart-watches-for-women-online
+                  - text: "|"
+                  - link "Scrunchies" [ref=e410] [cursor=pointer]:
+                    - /url: /scrunchies-online
+                  - text: "|"
+                  - link "Anklets" [ref=e411] [cursor=pointer]:
+                    - /url: /anklet-online
+                  - text: "|"
+                  - link "Sunglasses For Women" [ref=e412] [cursor=pointer]:
+                    - /url: /sunglasses-for-women-online
+                  - text: "|"
+                  - link "Womens Watch" [ref=e413] [cursor=pointer]:
+                    - /url: /womens-watch-online
+                  - text: "|"
+                  - link "Stockings" [ref=e414] [cursor=pointer]:
+                    - /url: /womens-stockings-online
+                  - text: "|"
+                  - link "Clutches" [ref=e415] [cursor=pointer]:
+                    - /url: /clutch-online
+                  - text: "|"
+                  - link "Hair Clips" [ref=e416] [cursor=pointer]:
+                    - /url: /hair-clips-online
+                - text: "Beauty Wellness and More:"
+                - generic [ref=e417]:
+                  - link "Mehendi" [ref=e418] [cursor=pointer]:
+                    - /url: /mehendi-online
+                  - text: "|"
+                  - link "Chocolates" [ref=e419] [cursor=pointer]:
+                    - /url: /chocolates-online
+                  - text: "|"
+                  - link "Kajal" [ref=e420] [cursor=pointer]:
+                    - /url: /kajal-online
+                  - text: "|"
+                  - link "Body Lotions" [ref=e421] [cursor=pointer]:
+                    - /url: /body-lotions-online
+                  - text: "|"
+                  - link "Menstrual Cup" [ref=e422] [cursor=pointer]:
+                    - /url: /menstrual-cup-online
+                  - text: "|"
+                  - link "Tampons" [ref=e423] [cursor=pointer]:
+                    - /url: /tampons-online
+                  - text: "|"
+                  - link "Lipstick" [ref=e424] [cursor=pointer]:
+                    - /url: /lipstick-online
+                  - text: "|"
+                  - link "Makeup Kit" [ref=e425] [cursor=pointer]:
+                    - /url: /makeup-kits-online
+                  - text: "|"
+                  - link "Sunscreen" [ref=e426] [cursor=pointer]:
+                    - /url: /sunscreen-online
+                  - text: "|"
+                  - link "Face Wash" [ref=e427] [cursor=pointer]:
+                    - /url: /face-wash-online
+                  - text: "|"
+                  - link "Foundation" [ref=e428] [cursor=pointer]:
+                    - /url: /foundation-online
+                  - text: "|"
+                  - link "Hair Colours" [ref=e429] [cursor=pointer]:
+                    - /url: /hair-colours-online
+                  - text: "|"
+                  - link "Highlighters" [ref=e430] [cursor=pointer]:
+                    - /url: /highlighters-online
+                  - text: "|"
+                  - link "Lip Balm" [ref=e431] [cursor=pointer]:
+                    - /url: /lip-balm-online
+                  - text: "|"
+                  - link "Moisturizer" [ref=e432] [cursor=pointer]:
+                    - /url: /moisturizer-online
+                  - text: "|"
+                  - link "Concealer" [ref=e433] [cursor=pointer]:
+                    - /url: /concealer-online
+                  - text: "|"
+                  - link "Hair Serums" [ref=e434] [cursor=pointer]:
+                    - /url: /hair-serum-online
+                  - text: "|"
+                  - link "Shampoo" [ref=e435] [cursor=pointer]:
+                    - /url: /shampoo-online
+                  - text: "|"
+                  - link "Soap" [ref=e436] [cursor=pointer]:
+                    - /url: /soap-online
+                  - text: "|"
+                  - link "Eye Makeup" [ref=e437] [cursor=pointer]:
+                    - /url: /eye-makeup-online
+                  - text: "|"
+                  - link "Eyeliner" [ref=e438] [cursor=pointer]:
+                    - /url: /eyeliner-online
+                  - text: "|"
+                  - link "Lip Gloss" [ref=e439] [cursor=pointer]:
+                    - /url: /lip-gloss-online
+                  - text: "|"
+                  - link "Makeup Brushes" [ref=e440] [cursor=pointer]:
+                    - /url: /makeup-brushes-online
+                  - text: "|"
+                  - link "Nail Polish" [ref=e441] [cursor=pointer]:
+                    - /url: /nail-polish-online
+                  - text: "|"
+                  - link "Scrub" [ref=e442] [cursor=pointer]:
+                    - /url: /scrub-online
+                  - text: "|"
+                  - link "Combs" [ref=e443] [cursor=pointer]:
+                    - /url: /hair-combs-online
+                  - text: "|"
+                  - link "Facial Kit" [ref=e444] [cursor=pointer]:
+                    - /url: /facial-kit-online
+                  - text: "|"
+                  - link "Hair Accessories" [ref=e445] [cursor=pointer]:
+                    - /url: /hair-accessory-online
+                  - text: "|"
+                  - link "Hair Extension" [ref=e446] [cursor=pointer]:
+                    - /url: /hair-extension-online
+                  - text: "|"
+                  - link "Hand Wash" [ref=e447] [cursor=pointer]:
+                    - /url: /hand-wash-online
+                  - text: "|"
+                  - link "Primer" [ref=e448] [cursor=pointer]:
+                    - /url: /primer-online
+                  - text: "|"
+                  - link "Sanitary Pads" [ref=e449] [cursor=pointer]:
+                    - /url: /sanitary-pads-online
+                  - text: "|"
+                  - link "Beard Oils" [ref=e450] [cursor=pointer]:
+                    - /url: /beard-oil-online
+                  - text: "|"
+                  - link "Blush" [ref=e451] [cursor=pointer]:
+                    - /url: /blush-online
+                  - text: "|"
+                  - link "Body Wash" [ref=e452] [cursor=pointer]:
+                    - /url: /body-wash-online
+                  - text: "|"
+                  - link "Eyeshadow" [ref=e453] [cursor=pointer]:
+                    - /url: /eyeshadow-online
+                  - text: "|"
+                  - link "Face Cleanser For Women" [ref=e454] [cursor=pointer]:
+                    - /url: /face-cleanser-for-women-online
+              - paragraph [ref=e455]:
+                - text: "Home Decor, Furnishing & more:"
+                - generic [ref=e456]:
+                  - link "Photo Frame" [ref=e457] [cursor=pointer]:
+                    - /url: /photo-frames-online
+                  - text: "|"
+                  - link "Dressing Table" [ref=e458] [cursor=pointer]:
+                    - /url: /dressing-table-online
+                  - text: "|"
+                  - link "Fan" [ref=e459] [cursor=pointer]:
+                    - /url: /fan-online
+                  - text: "|"
+                  - link "Mirrors" [ref=e460] [cursor=pointer]:
+                    - /url: /mirrors-online
+                  - text: "|"
+                  - link "Shoe Rack" [ref=e461] [cursor=pointer]:
+                    - /url: /shoe-rack-online
+                  - text: "|"
+                  - link "Curtains" [ref=e462] [cursor=pointer]:
+                    - /url: /curtains-online
+                  - text: "|"
+                  - link "Led Lights" [ref=e463] [cursor=pointer]:
+                    - /url: /led-lights-online
+                  - text: "|"
+                  - link "Room Heaters" [ref=e464] [cursor=pointer]:
+                    - /url: /room-heaters-online
+                  - text: "|"
+                  - link "Sofa Cover" [ref=e465] [cursor=pointer]:
+                    - /url: /sofa-cover-online
+                  - text: "|"
+                  - link "Balloons" [ref=e466] [cursor=pointer]:
+                    - /url: /balloons-online
+                  - text: "|"
+                  - link "Bean Bags" [ref=e467] [cursor=pointer]:
+                    - /url: /bean-bags-online
+                  - text: "|"
+                  - link "Dream Catchers" [ref=e468] [cursor=pointer]:
+                    - /url: /dream-catchers-online
+                  - text: "|"
+                  - link "Home Decor" [ref=e469] [cursor=pointer]:
+                    - /url: /home-decor-online
+                  - text: "|"
+                  - link "Mats" [ref=e470] [cursor=pointer]:
+                    - /url: /mats-online
+                  - text: "|"
+                  - link "Posters" [ref=e471] [cursor=pointer]:
+                    - /url: /posters-online
+                  - text: "|"
+                  - link "Wall Clocks" [ref=e472] [cursor=pointer]:
+                    - /url: /wall-clocks-online
+                  - text: "|"
+                  - link "Bed Sheets" [ref=e473] [cursor=pointer]:
+                    - /url: /bed-sheets-online
+                  - text: "|"
+                  - link "Blankets" [ref=e474] [cursor=pointer]:
+                    - /url: /blankets-online
+                  - text: "|"
+                  - link "Bookshelves" [ref=e475] [cursor=pointer]:
+                    - /url: /bookshelves-online
+                  - text: "|"
+                  - link "Diyas" [ref=e476] [cursor=pointer]:
+                    - /url: /diyas-online
+                  - text: "|"
+                  - link "Candles" [ref=e477] [cursor=pointer]:
+                    - /url: /candles-online
+                  - text: "|"
+                  - link "Ceiling Lights" [ref=e478] [cursor=pointer]:
+                    - /url: /ceiling-lights-online
+                  - text: "|"
+                  - link "Dustbins" [ref=e479] [cursor=pointer]:
+                    - /url: /dustbins-online
+                  - text: "|"
+                  - link "Mops" [ref=e480] [cursor=pointer]:
+                    - /url: /mops-online
+                  - text: "|"
+                  - link "Pillows" [ref=e481] [cursor=pointer]:
+                    - /url: /pillows-online
+                  - text: "|"
+                  - link "Wall Hangings" [ref=e482] [cursor=pointer]:
+                    - /url: /wall-hangings-online
+                  - text: "|"
+                  - link "Carpets" [ref=e483] [cursor=pointer]:
+                    - /url: /carpets-online
+                  - text: "|"
+                  - link "Chandeliers" [ref=e484] [cursor=pointer]:
+                    - /url: /chandeliers-online
+                  - text: "|"
+                  - link "Gaming Chairs" [ref=e485] [cursor=pointer]:
+                    - /url: /gaming-chairs-online
+                  - text: "|"
+                  - link "Bulb" [ref=e486] [cursor=pointer]:
+                    - /url: /bulb-online
+                  - text: "|"
+                  - link "Humidifiers" [ref=e487] [cursor=pointer]:
+                    - /url: /humidifier-online
+                  - text: "|"
+                  - link "Naphthalene Balls" [ref=e488] [cursor=pointer]:
+                    - /url: /naphthalene-balls-online
+                  - text: "|"
+                  - link "Recliner Chair" [ref=e489] [cursor=pointer]:
+                    - /url: /recliners-online
+                  - text: "|"
+                  - link "Stools" [ref=e490] [cursor=pointer]:
+                    - /url: /stool-online
+                  - text: "|"
+                  - link "Table Lamp" [ref=e491] [cursor=pointer]:
+                    - /url: /table-lamp-online
+                  - text: "|"
+                  - link "Torch" [ref=e492] [cursor=pointer]:
+                    - /url: /torch-online
+                  - text: "Kitchen and Appliances:"
+                  - link "Chef Aprons" [ref=e493] [cursor=pointer]:
+                    - /url: /chef-aprons-online
+                  - text: "|"
+                  - link "Pans" [ref=e494] [cursor=pointer]:
+                    - /url: /pans-online
+                  - text: "|"
+                  - link "Water Bottles" [ref=e495] [cursor=pointer]:
+                    - /url: /water-bottles-online
+                  - text: "|"
+                  - link "Lunch Boxes" [ref=e496] [cursor=pointer]:
+                    - /url: /lunch-boxes-online
+                  - text: "|"
+                  - link "Gas Stoves" [ref=e497] [cursor=pointer]:
+                    - /url: /gas-stoves-online
+                  - text: "|"
+                  - link "Gas Stove" [ref=e498] [cursor=pointer]:
+                    - /url: /gas-stove-online
+                  - text: "|"
+                  - link "Dinner Sets" [ref=e499] [cursor=pointer]:
+                    - /url: /dinner-sets-online
+                  - text: "|"
+                  - link "Roti Makers" [ref=e500] [cursor=pointer]:
+                    - /url: /roti-makers-online
+                  - text: "|"
+                  - link "Chopper" [ref=e501] [cursor=pointer]:
+                    - /url: /chopper-online
+                  - text: "|"
+                  - link "Fruit Baskets" [ref=e502] [cursor=pointer]:
+                    - /url: /fruit-baskets-online
+                  - text: "|"
+                  - link "Plates" [ref=e503] [cursor=pointer]:
+                    - /url: /plates-online
+                  - text: "|"
+                  - link "Pressure Cooker" [ref=e504] [cursor=pointer]:
+                    - /url: /pressure-cooker-online
+                  - text: "|"
+                - link "Chopsticks" [ref=e506] [cursor=pointer]:
+                  - /url: /chopsticks-online
+                - generic [ref=e507]:
+                  - text: "Toys and Stationary:"
+                  - link "Canvases" [ref=e508] [cursor=pointer]:
+                    - /url: /canvases-online
+                  - text: "|"
+                  - link "Teddy Bear" [ref=e509] [cursor=pointer]:
+                    - /url: /teddy-bear-online
+                  - text: "|"
+                  - link "Pens" [ref=e510] [cursor=pointer]:
+                    - /url: /pens-online
+                  - text: "|"
+                  - link "Remote Control Car" [ref=e511] [cursor=pointer]:
+                    - /url: /remote-control-car-online
+                  - text: "|"
+                  - link "Carrom Board" [ref=e512] [cursor=pointer]:
+                    - /url: /carrom-board-online
+                  - text: "|"
+                  - link "Dolls" [ref=e513] [cursor=pointer]:
+                    - /url: /dolls-online
+                  - text: "|"
+                  - link "Chess Board" [ref=e514] [cursor=pointer]:
+                    - /url: /chess-board-online
+                  - text: "|"
+                  - link "Notebooks" [ref=e515] [cursor=pointer]:
+                    - /url: /notebooks-online
+                  - text: "|"
+                  - link "Pencils" [ref=e516] [cursor=pointer]:
+                    - /url: /pencils-online
+                  - text: "|"
+                  - link "Calendars" [ref=e517] [cursor=pointer]:
+                    - /url: /calendars-online
+                  - text: "|"
+                  - link "Color Palettes" [ref=e518] [cursor=pointer]:
+                    - /url: /color-palettes-online
+                  - text: "|"
+                  - link "Pencil Box" [ref=e519] [cursor=pointer]:
+                    - /url: /pencil-box-online
+                  - text: "|"
+                  - link "Ball Pens" [ref=e520] [cursor=pointer]:
+                    - /url: /ball-pens-online
+                  - text: "|"
+                  - link "Envelopes" [ref=e521] [cursor=pointer]:
+                    - /url: /envelopes-online
+                  - text: "|"
+                  - link "Erasers" [ref=e522] [cursor=pointer]:
+                    - /url: /erasers-online
+                  - text: "|"
+                  - link "Slime" [ref=e523] [cursor=pointer]:
+                    - /url: /slime-online
+                  - text: "|"
+                  - link "Blackboards" [ref=e524] [cursor=pointer]:
+                    - /url: /blackboards-online
+                  - text: "|"
+                  - link "Gell Pens" [ref=e525] [cursor=pointer]:
+                    - /url: /gell-pens-online
+                  - text: "|"
+                  - link "Greenboards" [ref=e526] [cursor=pointer]:
+                    - /url: /greenboards-online
+                  - text: "|"
+                  - link "Sketch Pens" [ref=e527] [cursor=pointer]:
+                    - /url: /sketch-pens-online
+                  - text: "|"
+                  - link "Water Colors" [ref=e528] [cursor=pointer]:
+                    - /url: /water-colors-online
+                  - text: "Sports, Health and Fitness:"
+                  - link "Cricket Helmet" [ref=e529] [cursor=pointer]:
+                    - /url: /cricket-helmet-online
+                  - text: "|"
+                  - link "Volleyballs" [ref=e530] [cursor=pointer]:
+                    - /url: /volleyballs-online
+                  - text: "|"
+                  - link "Hand Grip" [ref=e531] [cursor=pointer]:
+                    - /url: /hand-grip-online
+                  - text: "|"
+                  - link "Dumbbells" [ref=e532] [cursor=pointer]:
+                    - /url: /dumbbells-online
+                  - text: "|"
+                  - link "Treadmills" [ref=e533] [cursor=pointer]:
+                    - /url: /treadmills-online
+                  - text: "|"
+                  - link "Yoga Mats" [ref=e534] [cursor=pointer]:
+                    - /url: /yoga-mats-online
+                  - text: "|"
+                  - link "Bandages" [ref=e535] [cursor=pointer]:
+                    - /url: /band-aids-online
+                  - text: "|"
+                  - link "Eye Drops" [ref=e536] [cursor=pointer]:
+                    - /url: /eye-drops-online
+                  - text: "|"
+                  - link "Skateboards" [ref=e537] [cursor=pointer]:
+                    - /url: /skateboards-online
+                  - text: "|"
+                  - link "Crepe Bandages" [ref=e538] [cursor=pointer]:
+                    - /url: /crepe-bandages-online
+                  - text: "|"
+                  - link "Side Arm Thrower" [ref=e539] [cursor=pointer]:
+                    - /url: /side-arm-thrower-online
+                  - text: "|"
+                  - link "Wheelchairs" [ref=e540] [cursor=pointer]:
+                    - /url: /wheelchairs-online
+                  - text: "|"
+                  - link "Cricket Balls" [ref=e541] [cursor=pointer]:
+                    - /url: /cricket-balls-online
+                  - text: "|"
+                  - link "Resistance Bands" [ref=e542] [cursor=pointer]:
+                    - /url: /resistance-bands-online
+                  - text: "Baby Products:"
+                  - link "Baby Toys" [ref=e543] [cursor=pointer]:
+                    - /url: /baby-toys-online
+                  - text: "|"
+                  - link "Baby Walkers" [ref=e544] [cursor=pointer]:
+                    - /url: /baby-walkers-online
+                  - text: "|"
+                  - link "Baby Beds" [ref=e545] [cursor=pointer]:
+                    - /url: /baby-beds-online
+                  - text: "|"
+                  - link "Baby Bath Tub" [ref=e546] [cursor=pointer]:
+                    - /url: /baby-bath-tub-online
+                  - text: "|"
+                  - link "Baby Carriers" [ref=e547] [cursor=pointer]:
+                    - /url: /baby-carriers-online
+                  - text: "|"
+                  - link "Baby Swings" [ref=e548] [cursor=pointer]:
+                    - /url: /baby-swings-online
+                  - text: "|"
+                  - link "Baby Food" [ref=e549] [cursor=pointer]:
+                    - /url: /baby-food-online
+                  - text: "|"
+                  - link "Baby Strollers" [ref=e550] [cursor=pointer]:
+                    - /url: /baby-strollers-online
+                  - text: "|"
+                  - link "Baby Blankets" [ref=e551] [cursor=pointer]:
+                    - /url: /baby-blankets-online
+                  - text: "|"
+                  - link "Baby Sleeping Bags" [ref=e552] [cursor=pointer]:
+                    - /url: /baby-sleeping-bags-online
+                  - text: "|"
+                  - link "Baby Soap" [ref=e553] [cursor=pointer]:
+                    - /url: /baby-soap-online
+                  - text: "|"
+                  - link "Baby Shampoo" [ref=e554] [cursor=pointer]:
+                    - /url: /baby-shampoo-online
+                  - text: "|"
+                  - link "Baby Powder" [ref=e555] [cursor=pointer]:
+                    - /url: /baby-powder-online
+                  - text: "Musical Instruments:"
+                  - link "Flutes" [ref=e556] [cursor=pointer]:
+                    - /url: /flutes-online
+                  - text: "|"
+                  - link "Dholaks" [ref=e557] [cursor=pointer]:
+                    - /url: /dholaks-online
+                  - text: "|"
+                  - link "Shehnais" [ref=e558] [cursor=pointer]:
+                    - /url: /shehnais-online
+                  - text: "Electronics & Accessories:"
+                  - link "Keyboards" [ref=e559] [cursor=pointer]:
+                    - /url: /keyboards-online
+                  - text: "|"
+                  - link "Earbuds" [ref=e560] [cursor=pointer]:
+                    - /url: /earbuds-online
+                  - text: "|"
+                  - link "Earphones" [ref=e561] [cursor=pointer]:
+                    - /url: /earphones-online
+                  - text: "|"
+                  - link "Speaker" [ref=e562] [cursor=pointer]:
+                    - /url: /speaker-online
+                  - text: "|"
+                  - link "Mouse" [ref=e563] [cursor=pointer]:
+                    - /url: /mouse-online
+                  - text: "|"
+                  - link "Vaccum Cleaner" [ref=e564] [cursor=pointer]:
+                    - /url: /vaccum-cleaner-online
+                  - text: "|"
+                  - link "Hair Straightener" [ref=e565] [cursor=pointer]:
+                    - /url: /hair-straightener-online
+                  - text: "|"
+                  - link "Hard Disks" [ref=e566] [cursor=pointer]:
+                    - /url: /hard-disks-online
+                  - text: "|"
+                  - link "Irons" [ref=e567] [cursor=pointer]:
+                    - /url: /irons-online
+                  - text: "|"
+                  - link "Trimmer" [ref=e568] [cursor=pointer]:
+                    - /url: /trimmer-online
+                  - text: "|"
+                  - link "Trimmers For Men" [ref=e569] [cursor=pointer]:
+                    - /url: /trimmers-for-men-online
+                  - text: "|"
+                  - link "Epilators" [ref=e570] [cursor=pointer]:
+                    - /url: /epilators-online
+                  - text: "|"
+                  - link "Hair Dryer" [ref=e571] [cursor=pointer]:
+                    - /url: /hair-dryer-online
+                  - text: "|"
+                  - link "Hdmi Cable" [ref=e572] [cursor=pointer]:
+                    - /url: /hdmi-cable-online
+                  - text: "|"
+                  - link "Mobile Cover" [ref=e573] [cursor=pointer]:
+                    - /url: /mobile-cover-online
+                  - text: "|"
+                  - link "Laptop Stands" [ref=e574] [cursor=pointer]:
+                    - /url: /laptop-stands-online
+                  - text: "|"
+                  - link "Neckband" [ref=e575] [cursor=pointer]:
+                    - /url: /bluetooth-neckbands-online
+                  - text: "|"
+                  - link "Pen Drives" [ref=e576] [cursor=pointer]:
+                    - /url: /pen-drives-online
+                  - text: "|"
+                  - link "Wifi Routers" [ref=e577] [cursor=pointer]:
+                    - /url: /wifi-routers-online
+          - generic [ref=e578]:
+            - generic [ref=e579]:
+              - generic [ref=e580]:
+                - generic [ref=e581]:
+                  - strong [ref=e582]: ABOUT
+                  - link "Contact Us" [ref=e583] [cursor=pointer]:
+                    - /url: /reseller-contact-us
+                  - link "Careers" [ref=e584] [cursor=pointer]:
+                    - /url: https://www.flipkartcareers.com/
+                - generic [ref=e585]:
+                  - strong [ref=e586]: HELP
+                  - link "Payments" [ref=e587] [cursor=pointer]:
+                    - /url: /pages/payments
+                  - link "Shipping" [ref=e588] [cursor=pointer]:
+                    - /url: /pages/shipping
+                  - link "Cancellation & Returns" [ref=e589] [cursor=pointer]:
+                    - /url: /pages/reseller-return-policy-may21
+                  - link "FAQ" [ref=e590] [cursor=pointer]:
+                    - /url: /pages/reseller-shopsy-faq-may21
+                - generic [ref=e591]:
+                  - strong [ref=e592]: CONSUMER POLICY
+                  - link "Terms Of Use" [ref=e593] [cursor=pointer]:
+                    - /url: /pages/reseller-terms-conditions
+                  - link "Privacy" [ref=e594] [cursor=pointer]:
+                    - /url: /pages/reseller-privacy-policy
+                  - link "Sitemap" [ref=e595] [cursor=pointer]:
+                    - /url: /sitemap
+                  - link "Grievance Redressal" [ref=e596] [cursor=pointer]:
+                    - /url: /pages/grievance-redressal-mechanism
+                  - link "EPR Compliance" [ref=e597] [cursor=pointer]:
+                    - /url: /pages/ewaste-compliance-tnc
+                  - link "FSSAI Food Safety Connect App" [ref=e598] [cursor=pointer]:
+                    - /url: https://fssai.gov.in/cms/food-safety-connect.php
+                - generic [ref=e599]:
+                  - strong [ref=e600]: SOCIAL
+                  - link "Facebook" [ref=e601] [cursor=pointer]:
+                    - /url: https://www.facebook.com/shopsyapp/
+                  - link "Instagram" [ref=e602] [cursor=pointer]:
+                    - /url: https://www.instagram.com/shopsy_app
+                  - link "Twitter" [ref=e603] [cursor=pointer]:
+                    - /url: https://twitter.com/shopsy_app?lang=en
+                  - link "YouTube" [ref=e604] [cursor=pointer]:
+                    - /url: https://www.youtube.com/@Shopsy
+              - generic [ref=e605]:
+                - generic [ref=e606]:
+                  - strong [ref=e607]: "Mail Us:"
+                  - generic [ref=e608]: Flipkart Internet Private Limited,
+                  - generic [ref=e609]: Buildings Alyssa, Begonia &
+                  - generic [ref=e610]: Clove Embassy Tech Village,
+                  - generic [ref=e611]: Outer Ring Road, Devarabeesanahalli Village,
+                  - generic [ref=e612]: Bengaluru, 560103,
+                  - generic [ref=e613]: Karnataka, India
+                - generic [ref=e614]:
+                  - strong [ref=e615]: "Registered Office Address:"
+                  - generic [ref=e616]: Flipkart Internet Private Limited,
+                  - generic [ref=e617]: Buildings Alyssa, Begonia &
+                  - generic [ref=e618]: Clove Embassy Tech Village,
+                  - generic [ref=e619]: Outer Ring Road, Devarabeesanahalli Village,
+                  - generic [ref=e620]: Bengaluru, 560103,
+                  - generic [ref=e621]: Karnataka, India
+                  - generic [ref=e622]: "CIN : U51109KA2012PTC066107"
+                  - generic [ref=e623]:
+                    - text: "Telephone:"
+                    - link "Telephone:" [ref=e624] [cursor=pointer]:
+                      - /url: tel:044-45614700
+                      - text: 044-45614700
+            - generic [ref=e625]:
+              - generic [ref=e626]:
+                - img "Become a Seller" [ref=e627]
+                - link "Become a Seller" [ref=e628] [cursor=pointer]:
+                  - /url: https://seller.flipkart.com/index.html#signUp/accountCreation/new?utm_source=ShopsyApp&utm_medium=ConsumerShopsyPage&utm_campaign=acquisition
+              - generic [ref=e629]:
+                - img "Help Center" [ref=e630]
+                - link "Help Center" [ref=e631] [cursor=pointer]:
+                  - /url: /reseller-contact-us
+              - generic [ref=e632]: © 2020-2026 Shopsy.in
+              - img "Payment methods" [ref=e633]
+  - alert [ref=e634]
